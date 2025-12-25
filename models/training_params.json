@@ -1,0 +1,28 @@
+{
+  "model_path": "C:\\Sirius University\\2 course\\3 semester\\Course\\Course_CV_3_2\\models\\plate_detector.pt",
+  "training_date": "2025-12-23T19:14:22.549591",
+  "training_time_seconds": 1674.834557,
+  "hyperparameters": {
+    "epochs": 100,
+    "batch_size": 8,
+    "image_size": 640,
+    "learning_rate": 0.001,
+    "patience": 20
+  },
+  "dataset_info": {
+    "train_samples": 16,
+    "val_samples": 4,
+    "total_samples": 20
+  },
+  "metrics": {
+    "mAP_50": 0.995,
+    "mAP_50_95": 0.9949999999999999,
+    "precision": 0.990021592665688,
+    "recall": 1.0
+  },
+  "training_results": {
+    "save_dir": "C:\\Sirius University\\2 course\\3 semester\\Course\\Course_CV_3_2\\models\\plate_detector",
+    "best_model": "C:\\Sirius University\\2 course\\3 semester\\Course\\Course_CV_3_2\\models\\plate_detector\\weights\\best.pt",
+    "epochs_trained": 100
+  }
+}

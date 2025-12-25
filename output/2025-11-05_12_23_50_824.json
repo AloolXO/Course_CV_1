@@ -1,0 +1,30 @@
+{
+  "image_name": "2025-11-05_12_23_50_824.png",
+  "image_path": "images\\2025-11-05_12_23_50_824.png",
+  "image_size": {
+    "width": 4096,
+    "height": 3000
+  },
+  "timestamp": "2025-12-24T00:16:42.047529",
+  "success": true,
+  "corners": [
+    [
+      1856.0,
+      262.0
+    ],
+    [
+      2316.0,
+      444.0
+    ],
+    [
+      2101.69140625,
+      907.5249633789062
+    ],
+    [
+      1651.0,
+      718.0
+    ]
+  ],
+  "confidence": 0.9903842210769653,
+  "message": "Successfully detected plate and extracted corners"
+}

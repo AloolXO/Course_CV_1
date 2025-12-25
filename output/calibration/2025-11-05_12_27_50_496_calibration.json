@@ -1,0 +1,235 @@
+{
+  "image_name": "2025-11-05_12_27_50_496.png",
+  "image_path": "images\\2025-11-05_12_27_50_496.png",
+  "image_size": {
+    "width": 4096,
+    "height": 3000
+  },
+  "timestamp": "2025-12-25T05:22:25.823442",
+  "success": true,
+  "message": "Successfully processed plate region",
+  "numbered_squares": {
+    "1": {
+      "vertices": [
+        [
+          230.5,
+          108.0
+        ],
+        [
+          332.83333333333326,
+          108.0
+        ],
+        [
+          332.83333333333326,
+          233.89999999999998
+        ],
+        [
+          230.5,
+          233.89999999999998
+        ]
+      ],
+      "center": [
+        281.66666666666663,
+        170.95
+      ],
+      "is_reference": true,
+      "grid_row": 0,
+      "grid_col": 2
+    },
+    "2": {
+      "vertices": [
+        [
+          6.625,
+          108.0
+        ],
+        [
+          124.49999999999999,
+          108.0
+        ],
+        [
+          124.49999999999999,
+          233.89999999999998
+        ],
+        [
+          6.625,
+          233.89999999999998
+        ]
+      ],
+      "center": [
+        65.5625,
+        170.95
+      ],
+      "is_reference": false,
+      "grid_row": 0,
+      "grid_col": 0
+    },
+    "3": {
+      "vertices": [
+        [
+          124.49999999999999,
+          108.0
+        ],
+        [
+          230.5,
+          108.0
+        ],
+        [
+          230.5,
+          233.89999999999998
+        ],
+        [
+          124.49999999999999,
+          233.89999999999998
+        ]
+      ],
+      "center": [
+        177.5,
+        170.95
+      ],
+      "is_reference": false,
+      "grid_row": 0,
+      "grid_col": 1
+    },
+    "4": {
+      "vertices": [
+        [
+          332.83333333333326,
+          108.0
+        ],
+        [
+          452.5,
+          108.0
+        ],
+        [
+          452.5,
+          233.89999999999998
+        ],
+        [
+          332.83333333333326,
+          233.89999999999998
+        ]
+      ],
+      "center": [
+        392.66666666666663,
+        170.95
+      ],
+      "is_reference": false,
+      "grid_row": 0,
+      "grid_col": 3
+    }
+  },
+  "pnp_solution": {
+    "success": true,
+    "rvec": [
+      NaN,
+      NaN,
+      NaN
+    ],
+    "tvec": [
+      NaN,
+      NaN,
+      NaN
+    ],
+    "rotation_matrix": [
+      [
+        NaN,
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN,
+        NaN
+      ]
+    ],
+    "euler_angles": {
+      "roll": NaN,
+      "pitch": NaN,
+      "yaw": NaN
+    },
+    "reprojection_error": NaN,
+    "accuracy_metrics": {
+      "mean_error_px": NaN,
+      "std_error_px": NaN,
+      "max_error_px": NaN,
+      "rmse_px": NaN,
+      "inliers_count": 4,
+      "total_points": 4,
+      "position_uncertainty_mm": NaN
+    },
+    "method_used": "SOLVEPNP_IPPE",
+    "camera_matrix": [
+      [
+        800.0,
+        0.0,
+        640.0
+      ],
+      [
+        0.0,
+        800.0,
+        480.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "dist_coeffs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "num_squares": 4,
+  "tcp_pose": {
+    "success": true,
+    "tcp_position": {
+      "x_mm": NaN,
+      "y_mm": NaN,
+      "z_mm": NaN,
+      "distance_mm": NaN
+    },
+    "tcp_orientation": {
+      "roll_deg": NaN,
+      "pitch_deg": NaN,
+      "yaw_deg": NaN
+    },
+    "rotation_matrix": [
+      [
+        NaN,
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN,
+        NaN
+      ],
+      [
+        NaN,
+        NaN,
+        NaN
+      ]
+    ],
+    "rvec": [
+      NaN,
+      NaN,
+      NaN
+    ],
+    "tvec": [
+      NaN,
+      NaN,
+      NaN
+    ],
+    "coordinate_system": "plate_origin_at_square_1",
+    "description": "TCP pose in calibration plate coordinate system"
+  }
+}

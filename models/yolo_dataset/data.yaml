@@ -1,0 +1,6 @@
+names:
+  0: calibration_plate
+nc: 1
+path: C:\Sirius University\2 course\3 semester\Course\Course_CV_3_2\models\yolo_dataset
+train: images/train
+val: images/val

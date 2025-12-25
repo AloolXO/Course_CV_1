@@ -1,0 +1,130 @@
+{
+  "image_name": "2025-11-05_12_19_43_288.png",
+  "image_path": "images\\2025-11-05_12_19_43_288.png",
+  "image_size": {
+    "width": 4096,
+    "height": 3000
+  },
+  "timestamp": "2025-12-25T05:21:07.253993",
+  "success": true,
+  "message": "Successfully processed plate region",
+  "numbered_squares": {
+    "1": {
+      "vertices": [
+        [
+          152.6875,
+          190.0
+        ],
+        [
+          209.5,
+          190.0
+        ],
+        [
+          209.5,
+          236.0
+        ],
+        [
+          152.6875,
+          236.0
+        ]
+      ],
+      "center": [
+        181.09375,
+        213.0
+      ],
+      "is_reference": true,
+      "grid_row": 1,
+      "grid_col": 0
+    },
+    "2": {
+      "vertices": [
+        [
+          262.77777777777777,
+          90.375
+        ],
+        [
+          375.08333333333337,
+          90.375
+        ],
+        [
+          375.08333333333337,
+          190.0
+        ],
+        [
+          262.77777777777777,
+          190.0
+        ]
+      ],
+      "center": [
+        318.93055555555554,
+        140.1875
+      ],
+      "is_reference": false,
+      "grid_row": 0,
+      "grid_col": 0
+    },
+    "3": {
+      "vertices": [
+        [
+          209.5,
+          190.0
+        ],
+        [
+          262.77777777777777,
+          190.0
+        ],
+        [
+          262.77777777777777,
+          236.0
+        ],
+        [
+          209.5,
+          236.0
+        ]
+      ],
+      "center": [
+        236.13888888888889,
+        213.0
+      ],
+      "is_reference": false,
+      "grid_row": 1,
+      "grid_col": 1
+    },
+    "4": {
+      "vertices": [
+        [
+          209.5,
+          236.0
+        ],
+        [
+          262.77777777777777,
+          236.0
+        ],
+        [
+          262.77777777777777,
+          279.5
+        ],
+        [
+          209.5,
+          279.5
+        ]
+      ],
+      "center": [
+        236.13888888888889,
+        257.75
+      ],
+      "is_reference": false,
+      "grid_row": 2,
+      "grid_col": 0
+    }
+  },
+  "pnp_solution": {
+    "success": false,
+    "message": "PnP solving failed"
+  },
+  "num_squares": 4,
+  "tcp_pose": {
+    "success": false,
+    "message": "PnP solution not available"
+  }
+}

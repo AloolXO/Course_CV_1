@@ -1,0 +1,13 @@
+{
+  "image_name": "2025-11-05_12_22_06_104.png",
+  "image_path": "images\\2025-11-05_12_22_06_104.png",
+  "image_size": {
+    "width": 4096,
+    "height": 3000
+  },
+  "timestamp": "2025-12-25T05:21:21.778846",
+  "success": false,
+  "message": "No squares reconstructed",
+  "numbered_squares": null,
+  "pnp_solution": null
+}
